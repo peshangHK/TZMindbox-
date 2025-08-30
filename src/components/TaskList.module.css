@@ -1,0 +1,101 @@
+
+.rootContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-self: center;
+  max-width: 95%;
+  height: 90vh;
+  border:solid 1px #f5ded1;
+  margin-top: 20px;
+  padding: 5px;
+}
+.rootContainer h4 {
+  font-size: 10vw;
+  color: #fc894d;
+  font-weight: 300;
+  padding: 1px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+.inputContainer {
+  flex-direction: row;
+  justify-content: center;
+  align-self: center;
+  align-items: center;
+  margin-top: 5px;
+  width: 90%;
+}
+.inputContainer input{
+  height: 34px;
+  width: 70%;
+  margin-right: 8px;
+  font-size: medium;
+  border-radius: 5px;
+  border: solid 1px #f5ded1;
+  outline: none;
+}
+.inputContainer input:focus {
+  border: solid 2px #f5ded1;
+  box-shadow: 0 0 3px #fc894d; 
+}
+.inputContainer button{
+  height: 36px;
+  width: 25%;
+  background-color: transparent;
+  border: none;
+}
+.inputContainer button:hover{
+  border: solid 2px #f5ded1;
+  box-shadow: 2px 2px 5px #fc894d;
+}
+.listContainer {
+  flex: 1;
+  margin: auto;
+  max-width: 100%;
+  overflow-y: auto;
+  overflow-x: auto;  
+  color: black;
+  max-height: 40vh;
+}
+.statusBarContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 90%;
+  border: medium solid #f5ded1;
+  position: sticky;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  height: auto;
+  margin-bottom: 20px;
+  margin-top: auto;
+  padding: 4px 6px;
+  box-sizing: border-box;
+}
+@media (max-width: 350px) {
+  .statusBarContainer {
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    gap: 6px;
+  }
+}
+.textBtnsContainer {
+  flex: row;
+  align-items: center;
+}
+.textContainer {
+  display: flex;
+  margin-left: 5px;
+  align-self: flex-start;
+  align-items: center;
+  justify-content: center;
+}
+.lastBtnContainer {
+  display: flex;
+  align-items: center;
+}

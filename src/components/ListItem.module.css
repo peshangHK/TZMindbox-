@@ -1,0 +1,31 @@
+
+.input[type="checkbox"] {
+  appearance: none;
+  width: 18px; 
+  height: 18px; 
+  border: 1px solid #ccc;
+  border-radius: 50%; 
+  background-color: #fff;
+  margin: 0 20px 0 0; 
+  position: relative;
+  cursor: pointer;
+  display: inline-grid; 
+  place-content: center;
+}
+
+.input[type="checkbox"]::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  background-color: #fc894d;
+  border-radius: 50%;
+  transform: scale(0);
+  transition: transform 0.2s ease-in-out;
+}
+.input[type="checkbox"]:checked::before {
+  transform: scale(1);
+}
+.input[type="checkbox"]:hover {
+  border-color: #fc894d;
+  transform: scale(1.1);
+}
